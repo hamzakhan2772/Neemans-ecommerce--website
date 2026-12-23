@@ -1,0 +1,52 @@
+*{
+     font-family: "Roboto", sans-serif;
+}
+
+
+.btn-outline-primary {
+  color: #d13f25;
+  border-color: #d13f25;
+}
+
+/* Hover State */
+.btn-outline-primary:hover {
+    color: #d13f25 !important;
+    border-color: #d13f25!important;
+    color: rgb(244, 123, 123) !important;
+    
+  }
+
+
+
+.btn-check:checked + .btn-outline-primary,
+.btn-check:active + .btn-outline-primary,
+.btn-outline-primary:active,
+.btn-outline-primary.active {
+  background-color: #d13f25; /* Dark Brown */
+  border-color: #d13f25;
+  color: #ffffff;
+}
+
+.category-circle:hover{
+    border-color: #d13f25;
+     background-color: #d13f25;
+
+}
+
+.aeioucontainer{
+    background-color: #e9e1d6;
+}
+
+
+.newradio:active{
+ background-color: rgba(0, 0, 0, 0.585);
+}
+
+
+
+ .reviewbox{  background-color: rgb(243, 242, 238);}
+
+
+ .comfort{
+    background-color:rgb(244, 229, 201);
+ }
