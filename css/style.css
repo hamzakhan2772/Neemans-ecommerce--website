@@ -2,6 +2,17 @@
      font-family: "Roboto", sans-serif;
 }
 
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+}
+
+
 
 .btn-outline-primary {
   color: #d13f25;
@@ -48,5 +59,9 @@
 
 
  .comfort{
-    background-color:rgb(244, 229, 201);
+    background-color:rgb(243, 242, 238);
+ }
+
+ .foemail{
+    background-color:rgb(212, 221, 209)
  }
