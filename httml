@@ -2,3 +2,18 @@
 
 
 <div class="grid text-center" style="grid-template-columns: 1fr 2f "></div>
+
+
+
+<input class="form-control me-2 rounded-pill px-4" type="search" placeholder="Search "
+                            aria-label="Search " />
+
+
+
+
+
+
+
+                            <svg class="bi" width="16" height="16">
+                                   
+                                </svg>

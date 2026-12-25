@@ -17,9 +17,78 @@
 </head>
 
 <body>
+
+    <section class="discountalert d-none d-lg-block">
+        <div class="d-flex justify-content-between justify-item-center px-5 pt-3 fg-white ">
+            <div class="fw-bold">
+                <span class="px-3"> <i class="fa-solid fa-shop"></i> Nearby Stores</span>
+                <span class="px-3"> <i class="fa-brands fa-google-play"></i> <i class="fa-brands fa-apple"></i>Download
+                    Mobile App</span>
+            </div>
+            <div>
+                <div id="textSlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1500">
+                    <div class="carousel-inner carousel-vertical fw-bold ">
+                        <div class="carousel-item active">
+                            <p> Student Exclusive Discount Live Now! 🎓 </p>
+                        </div>
+                        <div class="carousel-item">
+                            <p>🏷️ Buy 2 Get 7%, Buy 3 Get 10%</p>
+                        </div>
+                        <div class="carousel-item">
+                            <p>🌱 3.2M+ Plastic bottles recycled</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <ul class=" d-flex me-auto justify-content-around mb-2 mb-lg-0  ">
+
+                    <li class="nav-item dropdown px-3">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Track Order
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown px-3 fg-4">
+                        <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            About
+
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown px-3 fg-4">
+                        <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Help
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
-            <a class="navbar-brand me-5 " style="font-size: xx-large;" href="#">NEEMAN'S</a>
+            <a class="navbar-brand me-5 fs-6xl " href="#"><span class="fs-1 ps-lg-4">Neeman’s</span></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop"
                 aria-controls="staticBackdrop" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -92,8 +161,14 @@
                     </ul>
 
                     <form class="d-flex me-lg-3 col-lg-3 " role="search">
-                        <input class="form-control me-2 rounded-pill px-4" type="search" placeholder="Search "
-                            aria-label="Search " />
+                        <label class="form-control form-adorn d-flex align-items-center gap-2 rounded-pill">
+                            <div class="form-adorn-icon flex" aria-hidden="true">
+                                <svg class="bi" width="16" height="16">
+                                    <use href="/image/search.svg" />
+                                </svg>
+                            </div>
+                            <input type="search" class="form-ghost" placeholder=" Search...">
+                        </label>
 
                     </form>
 
@@ -134,8 +209,9 @@
         </div>
     </nav>
 
-    <div id="carouselExample" class="carousel carousel-overlay slide p-3">
-        <div class="position-absolute d-flex align-self-center bg-white p-2 px-3 z-2 mt-3 rounded-9 ">
+    <div id="carouselExample" class="carousel carousel-overlay slide ">
+        <div
+            class="position-absolute d-flex align-self-center bg-white p-2 px-3 z-2 mt-4 rounded-9 col-10 col-lg-auto px- d-flex justify-content-center align-items-center gap-2 ">
             <div class="bg-white  ">
                 <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
                 <label class="btn btn-outline-primary  p-2  px-5 mx-1" for="btnradio1">Men</label>
@@ -144,29 +220,36 @@
                 <label class="btn btn-outline-primary p-2  px-4 mx-1" for="btnradio2">Women</label>
             </div>
         </div>
-        <div class="carousel-inner rounded-5">
-            <div class="carousel-item active">
-                <img src="https://neemans.com/cdn/shop/files/2400-x-792_1_bd0646c1-5f15-4e6e-88bc-618bd469c9a2.jpg?v=1796364802&width=2400"
-                    class="d-block w-100" alt="...">
+        <div class="carousel-inner" data-bs-ride="carousel" data-bs-interval="2500">
+            <div class="carousel-item active ">
+                <img src="https://neemans.com/cdn/shop/files/2400-x-792_christmas.jpg?v=1797931961&width=2400"
+                    class="d-block w-100 d-none d-md-block rounded-7 px-3 py-3" style="height: 500px;" alt="...">
+                <img src="https://neemans.com/cdn/shop/files/image_2_b3f71444-1c25-47e9-8c40-323b1fb040f2.png?v=1797937621&width=1000"
+                    class="d-block w-100 d-block d-md-none " style="height: 550px;" alt="...">
             </div>
             <div class="carousel-item">
                 <img src="https://neemans.com/cdn/shop/files/Desktop_Banner_7_20fa3972-b55c-43ea-a702-fe23a6c10f42.jpg?v=1797854354&width=2400"
-                    class="d-block w-100" alt="...">
+                    class="d-block w-100 d-none d-md-block rounded-7 px-3 py-3" style="height: 500px;" alt="...">
+                <img src="https://neemans.com/cdn/shop/files/Mobile_Banner_2_f6ad112c-ceca-4d83-9305-ba8c0feaeb58.gif?v=1798192926&width=1000"
+                    class="d-block w-100 d-block d-md-none " style="height: 550px;" alt="...">
             </div>
             <div class="carousel-item">
                 <img src="https://neemans.com/cdn/shop/files/Desktop_Banner_6_3d2f1d88-a398-4605-8804-8a374da98ccf.jpg?v=1797854235&width=2400"
-                    class="d-block w-100" alt="...">
+                    class="d-block w-100 d-none d-md-block rounded-7 px-3 py-3" alt="...">
+                <img src="https://neemans.com/cdn/shop/files/Mobile_Banner_8_e451a0a0-eba5-4f1f-a792-1daa01972f4b.jpg?v=1797854233&width=1000"
+                    class="d-block w-100 d-block d-md-none " style="height: 550px;" alt="...">
             </div>
         </div>
         <div class="carousel-overlay-controls">
 
             <div class="carousel-indicators d-flex align-items-center   ">
                 <div
-                    class="d-flex justify-content-center bg-inverse bg-opacity-70 align-items-center rounded-pill px-1 ">
-                    <button class="btn-icon btn-sm btn-subtle theme-secondary rounded-circle p-2" type="button"
-                        data-bs-target="#carouselExample" data-bs-slide="prev">
+                    class="d-flex justify-content-center bg-inverse bg-opacity-70 align-items-center rounded-pill p-2 ">
+                    <button style="background-color: white;"
+                        class="btn-icon btn-sm btn-subtle theme-secondary rounded-circle p-2 d-none d-md-block "
+                        type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
                         <span class="carousel-icon-prev" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
+                        <span class="visually-hidden ">Previous</span>
                     </button>
                     <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active "
                         aria-current="true" aria-label="Slide 1"></button>
@@ -174,10 +257,12 @@
                         aria-label="Slide 2"></button>
                     <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"
                         aria-label="Slide 3"></button>
-                    <button class="btn-icon btn-sm btn-subtle theme-secondary rounded-circle p-2 " type="button"
-                        data-bs-target="#carouselExample" data-bs-slide="next">
+                    <button style="background-color: white"
+                        class="btn-icon btn-sm btn-subtle theme-secondary rounded-circle p-2 d-none d-md-block  "
+                        type="button" data-bs-target="#carouselExample" data-bs-slide="next">
                         <span class="carousel-icon-next" aria-hidden="true"></span>
                         <span class="visually-hidden">Next</span>
+
                     </button>
 
                 </div>
@@ -185,9 +270,9 @@
         </div>
     </div>
 
-    <div class="container my-4">
+    <section class="Circlelist my-4">
 
-        <div class="d-flex flex-nowrap overflow-auto gap-4 py-2 px-5 category-scroll">
+        <div class="d-flex flex-nowrap overflow-x-auto overflow-y-hidden gap-3 py- px-5 category-scroll">
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
@@ -305,38 +390,64 @@
 
 
         </div>
-    </div>
+    </section>
     <section>
-        <div class="row flex justify-content-center py-5 border-top pe-4">
-            <div class="col-lg-2">
-                <h2>LOVED BY <span style="color: red;">5M+ </span>SHOPPERS</h2>
+       
+<div class="d-flex flex-column flex-lg-row align-items-center justify-content-between py-5 border-top px-3 px-lg-4">
+
+
+    <div class="py-3 text-center text-lg-start">
+        <h2 class="mb-0">LOVED BY <span style="color: red;">5M+</span> SHOPPERS</h2>
+    </div>
+
+  
+    <div class="row row-cols-2 row-cols-lg-4 g-0 w-100 w-lg-auto last-feature gt-2">
+
+        <div class="col p-3 p-lg-4 border-end">
+            <div class="fw-bold">
+                Lighter On The Planet
             </div>
-            <div class="col-lg-8">
-                <div class="row row-col-8 ">
-                    <div style="font-weight: bold;" class="col border-end pe-4"><span>Lighter On The Planet</span><br>
-                        <span style="color: grey;">32L plastic bottles recycled into footwear</span>
-                    </div>
-                    <div style="font-weight: bold;" class="col border-end pe-4"><span>Comfort First Design</span><br>
-                        <span style="color: grey;">Loved by thousands. Rated 4.6★+</span>
-                    </div>
-                    <div style="font-weight: bold;" class="col border-end pe-4"><span>Proudly Homegrown</span><br>
-                        <span style="color: grey;"> 50+ stores across India and delivering everywhere</span>
-                    </div>
-                    <div style="font-weight: bold;" class="col "><span>Plenty To Pick From</span><br>
-                        <span style="color: grey;">500+ styles and new ones added every month</span>
-                    </div>
-
-
-                </div>
+            <div class="text-secondary">
+                32L plastic bottles recycled into footwear
             </div>
         </div>
+
+        <div class="col p-3 p-lg-4 border-end">
+            <div class="fw-bold">
+                Comfort First Design
+            </div>
+            <div class="text-secondary">
+                Loved by thousands. Rated 4.6★+
+            </div>
+        </div>
+
+        <div class="col p-3 p-lg-4 border-end">
+            <div class="fw-bold">
+                Proudly Homegrown
+            </div>
+            <div class="text-secondary">
+                50+ stores across India and delivering everywhere
+            </div>
+        </div>
+
+        <div class="col p-3 p-lg-4">
+            <div class="fw-bold">
+                Plenty To Pick From
+            </div>
+            <div class="text-secondary">
+                500+ styles and new ones added every month
+            </div>
+        </div>
+
+    </div>
+</div>
 
     </section>
 
     <section>
 
         <div>
-            <div class="place-items-center text-center pt-5 pb-5 bg-body-tertiary">
+            <div class="place-items-center text-center pt-5 pb-5 bg-body-tertiary px-3">
                 <div class=" bg-muted-success p-3 px-4 rounded-pill">
                     <i class="fa-solid fa-leaf"></i>
                 </div>
@@ -353,14 +464,14 @@
     <section class="aeioucontainer">
 
 
-        <div class="grid text-center grid-auto-flow-dense" style="--bs-columns: 3 ;">
-            <div class="g-col-2 p-5">
+        <div class="row text-center g-3 align-items-center">
+            <div class="col-12 p-4 order-2 order-lg-1 col-lg-8">
 
                 <video
                     src="https://neemans.com/cdn/shop/videos/c/vp/ad9f66964af24b5abd303372ebca812d/ad9f66964af24b5abd303372ebca812d.m3u8?v=0"
                     class="2xl:object-fit-contain border rounded w-100" controls muted playsinline alt="...">
             </div>
-            <div class="d-flex flex-column justify-content-center align-items-center ">
+            <div class=" col d-flex flex-column justify-content-center align-items-center py-3 order-1 order-lg-2">
                 <h2>A - E - I - O - U, Tusshar?</h2>
                 <p class="fs-sm">For those who don't speak Tusshar, here's the gist: he's got his <br>hands on some
                     seriously comfy styles for half the price at<br> Neeman's 8th Anniversary Sale. You can too! </p>
@@ -1260,18 +1371,19 @@
             <div id="carouselStackedIndicators" class="carousel slide p-4">
                 <div class="carousel-inner rounded-5 mb-4">
                     <div class="carousel-item active">
-                        <div class="grid text-center grid-cols-2 ">
-                            <div class="d-flex justify-content-between p-4 gap-3 reviewbox">
-                                <div class="w-auto" style="height: 400px;">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 text-center">
+                            <div
+                                class="d-flex flex-column flex-lg-row justify-content-between align-items-center p-4 gap-3 reviewbox">
+                                <div class="" style="height: 400px;">
 
                                     <img src="https://neemans.com/cdn/shop/files/image_8_b0ee21c1-840b-4718-8430-6b649915e3ae.png?v=1796040581&width=472"
                                         class="w-auto h-100 object-fit-contain rounded-9" alt="Review">
 
                                 </div>
-                                <div class="d-flex flex-column justify-content-center align-items-center ">
+                                <div class="d-flex flex-column justify-content-center align-items-center  ">
                                     <h2 class="fg-emphasis-danger">From Kazakhstan, With Comfort!</h2>
                                     <p class="fs-sm">
-                                        "Exploring the snowy landscapes of Kazakhstan was an <br>incredible experience,
+                                        "Exploring the snowy landscapes of Kazakhstan was an incredible experience,
                                         and comfort made it even better"
                                     </p>
 
@@ -1299,7 +1411,8 @@
 
                             <div class="bg-inverse">
 
-                                <div class="d-flex justify-content-between p-4 gap-3 reviewbox">
+                                <div
+                                    class="d-flex flex-column flex-lg-row justify-content-between align-items-center p-4 gap-3 reviewbox">
                                     <div class="w-auto" style="height: 400px;">
 
                                         <img src="https://neemans.com/cdn/shop/files/review.png?v=1787834629&width=800"
@@ -1307,24 +1420,23 @@
 
                                     </div>
                                     <div class="d-flex flex-column justify-content-center align-items-center ">
-                                        <h2 class="fg-emphasis-danger">From Kazakhstan, With Comfort!</h2>
+                                        <h2 class="fg-emphasis-danger">Fabulous Feet Care</h2>
                                         <p class="fs-sm">
-                                            "Exploring the snowy landscapes of Kazakhstan was an <br>incredible
-                                            experience,
-                                            and comfort made it even better"
+                                            I am very happy to have bought this pair. Lightweight perfect fit, beautiful
+                                            feel
                                         </p>
 
                                         <div
                                             class="featured-product d-flex align-items-center gap-3 p-2 rounded-4 bg-white">
 
-                                            <img src="https://neemans.com/cdn/shop/files/BWSLU_Mustard-Black_1.png?v=1782797181&width=200"
+                                            <img src="https://neemans.com/cdn/shop/files/White-Black_675c9000-2be8-428a-892c-569152555ff8.png?v=1734085348&width=200"
                                                 class="product-img w-7 rounded-7 bg-subtle-inverse" alt="Shoe">
 
                                             <div class="flex-grow-1 text-start">
                                                 <span class="badge text-bg-info">Featured Product</span>
 
                                                 <p class="mb-1 mt-2 fs-sm">
-                                                    Begin Walk Soothe Lace Ups for Men : Yellow
+                                                    Crossover Brogues : Black
                                                 </p>
 
                                                 <small>⭐ 4.95 (19)</small>
@@ -1341,8 +1453,9 @@
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <div class="grid text-center grid-cols-2 ">
-                            <div class="d-flex justify-content-between p-4 gap-3 reviewbox">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 text-center">
+                            <div
+                                class="d-flex flex-column flex-lg-row justify-content-between align-items-center p-4 gap-3 reviewbox">
                                 <div class="w-auto" style="height: 400px;">
 
                                     <img src="https://neemans.com/cdn/shop/files/image_1_fb61e625-21bf-4dc3-a87a-d339c1540699.png?v=1790246635&width=472"
@@ -1352,7 +1465,7 @@
                                 <div class="d-flex flex-column justify-content-center align-items-center ">
                                     <h2 class="fg-emphasis-danger">From Kazakhstan, With Comfort!</h2>
                                     <p class="fs-sm">
-                                        "Exploring the snowy landscapes of Kazakhstan was an <br>incredible experience,
+                                        "Exploring the snowy landscapes of Kazakhstan was an incredible experience,
                                         and comfort made it even better"
                                     </p>
 
@@ -1380,7 +1493,8 @@
 
                             <div class="bg-inverse">
 
-                                <div class="d-flex justify-content-between p-4 gap-3 reviewbox">
+                                <div
+                                    class="d-flex flex-column flex-lg-row justify-content-between align-items-center p-4 gap-3 reviewbox">
                                     <div class="w-auto" style="height: 400px;">
 
                                         <img src="https://neemans.com/cdn/shop/files/04_2.jpg?v=1786007765&width=472"
@@ -1390,7 +1504,7 @@
                                     <div class="d-flex flex-column justify-content-center align-items-center ">
                                         <h2 class="fg-emphasis-danger">From Kazakhstan, With Comfort!</h2>
                                         <p class="fs-sm">
-                                            "Exploring the snowy landscapes of Kazakhstan was an <br>incredible
+                                            "Exploring the snowy landscapes of Kazakhstan was an incredible
                                             experience,
                                             and comfort made it even better"
                                         </p>
@@ -1422,8 +1536,9 @@
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <div class="grid text-center grid-cols-2 ">
-                            <div class="d-flex justify-content-between p-4 gap-3 reviewbox">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 text-center">
+                            <div
+                                class="d-flex flex-column flex-lg-row justify-content-between align-items-center p-4 gap-3 reviewbox">
                                 <div class="w-auto" style="height: 400px;">
 
                                     <img src="https://neemans.com/cdn/shop/files/4_0a75fb22-7e70-4761-97df-81a0433d2f51.png?v=1773661030&width=472"
@@ -1433,7 +1548,7 @@
                                 <div class="d-flex flex-column justify-content-center align-items-center ">
                                     <h2 class="fg-emphasis-danger">From Kazakhstan, With Comfort!</h2>
                                     <p class="fs-sm">
-                                        "Exploring the snowy landscapes of Kazakhstan was an <br>incredible experience,
+                                        "Exploring the snowy landscapes of Kazakhstan was an incredible experience,
                                         and comfort made it even better"
                                     </p>
 
@@ -1461,7 +1576,8 @@
 
                             <div class="bg-inverse">
 
-                                <div class="d-flex justify-content-between p-4 gap-3 reviewbox">
+                                <div
+                                    class="d-flex flex-column flex-lg-row justify-content-between align-items-center p-4 gap-3 reviewbox">
                                     <div class="w-auto" style="height: 400px;">
 
                                         <img src="https://neemans.com/cdn/shop/files/review.png?v=1787834629&width=800"
@@ -1471,7 +1587,7 @@
                                     <div class="d-flex flex-column justify-content-center align-items-center ">
                                         <h2 class="fg-emphasis-danger">From Kazakhstan, With Comfort!</h2>
                                         <p class="fs-sm">
-                                            "Exploring the snowy landscapes of Kazakhstan was an <br>incredible
+                                            "Exploring the snowy landscapes of Kazakhstan was an incredible
                                             experience,
                                             and comfort made it even better"
                                         </p>
@@ -1509,8 +1625,8 @@
 
 
                         <div class="carousel-indicators m-auto d-flex align-items-center  ">
-                            <div class="bg-muted-inverse p-2 mt-4 rounded-pill">
-                                <button class="btn-icon btn-sm rounded-circle p-2 border-5 border-black" type="button"
+                            <div class=" p-2 mt-4 rounded-pill">
+                                <button class="btn-icon btn-sm rounded-circle p-2  border-black" type="button"
                                     data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
                                     <span class="carousel-icon-prev" aria-hidden="true"></span>
                                     <span class="visually-hidden">Previous</span>
@@ -1522,7 +1638,7 @@
                                 <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2"
                                     aria-label="Slide 3"></button>
 
-                                <button class="btn-icon btn-sm  rounded-circle p-2 border-5 border-black" type="button"
+                                <button class="btn-icon btn-sm  rounded-circle p-2 border-black" type="button"
                                     data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
                                     <span class="carousel-icon-next" aria-hidden="true"></span>
                                     <span class="visually-hidden">Next</span>
@@ -1538,7 +1654,7 @@
     <section class="flipkartamzon">
         <div class="p-lg-5 m-4 mt-5  rounded-9 comfort">
             <div class="grid grid-cols-1 md:grid-cols-2 text-center">
-                <div class="text-center md:text-start p-4">
+                <div class=" md:text-start px-3">
                     <div
                         class="bg-white d-inline-flex align-items-center justify-content-center py-3 px-4 rounded-pill  mx-auto fs-lg bg-opacity-25">
                         <i class="fa-solid fa-bell"></i>
@@ -1547,13 +1663,19 @@
                     <h2>Comfort loved and<br> trusted by 5M+<br> customers</h2>
                 </div>
 
-                <div class="">
-                    <div class=" text-end d-flex justify-content-end gap-2">
-                        <img src="https://neemans.com/cdn/shop/files/Frame_3076.png?v=1755423371&width=200"
-                            class=" object-fit-contain border-end p-5 border-black" width="200" height="200" alt="...">
+                <div class=" d-flex justify-content-end">
+                    <div class=" text-end d-flex justify-content-end gap-2 justify-item-center">
+                        <div class="d-flex justify-content-center align-items-center">
 
-                        <img src="https://neemans.com/cdn/shop/files/Amazon.svg?v=1757056794&width=200"
-                            class=" object-fit-contain p-5" width="200" height="200" alt="...">
+                            <img src="https://neemans.com/cdn/shop/files/Frame_3076.png?v=1755423371&width=200"
+                                class="img-fluid object-fit-contain border-end border-black p-3 p-lg-2"
+                                style="width: 200px; height: 150px;" alt="...">
+
+                            <img src="https://neemans.com/cdn/shop/files/Amazon.svg?v=1757056794&width=200"
+                                class="img-fluid object-fit-contain p-3 p-lg-2" style="width: 200px; height: 150px;"
+                                alt="...">
+
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1562,23 +1684,26 @@
 
     <section class="shop by category">
 
-        <div class=" p-4  mt-4 ">
+        <div class=" p-lg-3 p-2 mt-4 ">
             <h1 style="font-family: bebas;font-weight: bold;" class="text-center mb-5 ">FEATURED PICKS</h1>
             <div class="position-relative d-flex align-items-center justify-content-end p-3  ">
 
-                <div class="bg-white position-absolute start-50 translate-middle-x p-3 rounded-4 bg-opacity-25 border border-black col-12 col-lg-auto"
+                <div class="bg-white position-absolute start-50 translate-middle-x p-3 rounded-pill  bg-opacity-25 border border-black col-10 col-lg-auto px-4 d-flex justify-content-center align-items-center gap-2"
                     style="backdrop-filter: blur(10px);">
-                    <input type="radio" class="btn-check newradio" name="" id="btnradio1" autocomplete="off" checked>
-                    <label class="btn btn-outline-primary  p-2  px-5 mx-1 fw-bold " for="btnradio1">New Arrivals</label>
 
-                    <input type="radio" class="btn-check newradio " name="" id="btnradio2" autocomplete="off">
-                    <label class="btn btn-outline-primary p-2  px-4 mx-1 fw-bold " for="btnradio2">Best Seller
-                    </label>
+                    <input type="radio" class="btn-check newradio" name="products" id="btnradio1" autocomplete="off"
+                        checked>
+                    <label class="btn btn-outline-primary rounded-pill p-2 px-3  fw-bold" for="btnradio1">New
+                        Arrivals</label>
+
+                    <input type="radio" class="btn-check newradio" name="products" id="btnradio2" autocomplete="off">
+                    <label class="btn btn-outline-primary rounded-pill p-2  px-3  fw-bold" for="btnradio2">Best
+                        Seller</label>
+
                 </div>
 
-
             </div>
-            <div class="grid grid-cols-2 md:grid-cols-4 text-center mt-5 px-3 gap-3">
+            <div class="grid grid-cols-2 md:grid-cols-4 text-center mt-5 px-1 gap-3">
                 <div> <img
                         src="https://neemans.com/cdn/shop/files/WEB_CARD_1_45c4212f-f286-4a13-a17d-2084d1213a12.jpg?v=1786100242&width=600 "
                         class="img-fluid  " alt="...">

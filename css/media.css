@@ -3,3 +3,9 @@
         width: 100% !important;
     }
 }
+
+@media (max-width: 991px) {
+    .last-feature {
+        background-color: #f8f1e7;
+    }
+}
