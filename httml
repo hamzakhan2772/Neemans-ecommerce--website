@@ -1,68 +1,108 @@
-<button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
-  Toggle static offcanvas
-</button>
+<div class="offcanvas offcanvas-start  " data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
+                aria-labelledby="staticBackdropLabel" style="width: 85%; background-color: rgb(243, 242, 238);">
+                <div class="offcanvas-body  ">
+                    <ul class="navbar-nav me-auto  mb-2 mb-lg-0 mx-5  ">
+                        <li class="nav-item dropdown px-2">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                New
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown px-2">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Men
+                            </a>
+                            <ul class="dropdown-menu ">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown px-2">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Women
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown px-2">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false" style="color: rgba(198, 38, 38, 0.997);">
+                                Offers
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                    </ul>
 
-<div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
-  <div class="offcanvas-header">
-    <h5 class="offcanvas-title" id="staticBackdropLabel">Offcanvas</h5>
-    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-  </div>
-  <div class="offcanvas-body">
-    <div>
-      I will not close if you click outside of me.
-    </div>
-  </div>
-</div>
-
-
-<button type="button" class="btn-close position-absolute bg-white p-2 rounded-circle bg-white "
-                        style="left: calc(100% + 15px); top: 15px;" data-bs-dismiss="offcanvas" aria-label="Close">
-                    </button>
-
-                    <div
-                        class=" col d-flex flex-column justify-content-start align-items-start py-3 order-1 order-lg-2 px-3 bg-white rounded-9 d-block d-md-none">
-                        <h2>Hey, Shoe lover !</h2>
-                        <p class="fs-sm">
-                            Login to manage your order, rewards, address and other details.
-                        </p>
-                        <button type="button"
-                            class="btn-solid theme-inverse btn-lg rounded-pill fs-sm px-4">Login/Singup</button>
-                    </div>
-
-
-
-   <!-- <div class="d-block d-md-none bg-white m-2 p-2">
-                    <form class="d-flex me-lg-3 col-lg-3 " role="search">
+                    <form class="d-flex me-lg-3 col-lg-3 " role="search ">
                         <label class="form-control form-adorn d-flex align-items-center gap-2 rounded-pill">
                             <div class="form-adorn-icon flex" aria-hidden="true">
                                 <svg class="bi" width="16" height="16">
                                     <use href="/image/search.svg" />
                                 </svg>
                             </div>
-                            <input type="search" class="form-ghost py-1" placeholder=" Search...">
+                            <input type="search" class="form-ghost" placeholder=" Search...">
                         </label>
 
                     </form>
-                    <img src="https://neemans.com/cdn/shop/files/EOSS_Hamburger.jpg?v=1798460160&width=600?width=800"
-                        class="img-fluid rounded-9   d-block d-md-none py-0 my-3" alt="...">
-                   
-                        <div class="d-flex align-items-center gap-3 mb-3 ">
-                            <h6 class="mb-0 text-nowrap">Shop By Use</h6>
-                        </div>
-                         <div class="row gt-1 d-flex justify-content-center">
-                         <img src="https://neemans.com/cdn/shop/files/Men_2a3fe05f-0002-4dc4-9370-c6859197c63a.png?v=1760278146&width=400"
-                        class="img-fluid rounded-9 col-5 bg-muted-info d-block d-md-none px-0 my-3" alt="...">
-                         <img src="https://neemans.com/cdn/shop/files/Women_77406ca9-a095-4381-87c8-740e15ae3432.png?v=1760278193&width=400"
-                        class="img-fluid rounded-9  col-5 d-block d-md-none px-0 my-3" alt="...">
-                          <div class="row gt-1 d-flex justify-content-center">
-                         <img src="https://neemans.com/cdn/shop/files/New_Launches_48dd9764-cde8-4a0e-8190-92a50950670d.png?v=1760261512&width=400"
-                        class="img-fluid rounded-9 col-5  d-block d-md-none px-0 my-3" alt="...">
-                         <img src=""
-                        class="img-fluid rounded-9  col-5 d-block d-md-none px-0 my-3" alt="...">
-                          <div class="row gt-1 d-flex justify-content-center">
-                         <img src=""
-                        class="img-fluid rounded-9 col-5  d-block d-md-none px-0 my-3" alt="...">
-                         <img src=""
-                        class="img-fluid rounded-9  col-5 d-block d-md-none px-0 my-3" alt="...">
-                    </div>
-                </div> -->
+
+                    <ul class="navbar-nav">
+
+                        <a class="nav-link  d-flex flex-column align-items-center p-0 mx-2" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa-regular fa-user"></i>
+                            <span>Account</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                            <li><a class="dropdown-item" href="#">Orders</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Logout</a></li>
+                        </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  d-flex flex-column align-items-center p-0 mx-3" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span>CART</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="#">Profile</a></li>
+                                <li><a class="dropdown-item" href="#">Orders</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Logout</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
