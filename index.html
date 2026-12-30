@@ -86,98 +86,269 @@
     </section>
 
 
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary py-lg-2 ">
         <div class="container-fluid">
-            <a class="navbar-brand me-5 fs-6xl " href="#"><span class="fs-1 ps-lg-4">Neeman’s</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop"
-                aria-controls="staticBackdrop" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon order-1"></span>
-            </button>
+            <div class="d-flex align-items-center gap-2">
+                <button class="navbar-toggler border-0 shadow-none p-0" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenu" aria-controls="mobileMenu">
 
-            <div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
-                aria-labelledby="staticBackdropLabel">
-                <div class="offcanvas-header">
-                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                </div>
+                    <i class="fa-solid fa-bars fs-4"></i>
+                </button>
+                <a class="navbar-brand me-5 fs-6xl " href="#"><span
+                        class="fs-lg ps-lg-4 d-block d-md-none ">Neeman’s</span></a>
+                <a class="navbar-brand me-5 fs-6xl " href="#"><span
+                        class="fs-2xl   d-none d-md-block">Neeman’s</span></a>
 
-                <div class="offcanvas-body ">
-                    <ul class="navbar-nav me-auto  mb-2 mb-lg-0 mx-5 ">
-                        <li class="nav-item dropdown px-2">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                New
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item dropdown px-2">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Men
-                            </a>
-                            <ul class="dropdown-menu ">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item dropdown px-2">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Women
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item dropdown px-2">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false" style="color: rgba(198, 38, 38, 0.997);">
-                                Offers
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                    </ul>
+            </div>
+            <div class="d-flex  justify-item-center d-block d-md-none gap-3 fg-black">
+                <a class="nav-link" href="#"><span><i class="fa-solid fa-shop"></i> </span></a>
+                <a class="nav-link" href="#"><span><i class="fa-solid fa-cart-shopping"></i></span></a>
+                <a class="nav-link" href="#"> <span><i class="fa-regular fa-user"></i></span></a>
 
-                    <form class="d-flex me-lg-3 col-lg-3 " role="search">
-                        <label class="form-control form-adorn d-flex align-items-center gap-2 rounded-pill">
-                            <div class="form-adorn-icon flex" aria-hidden="true">
-                                <svg class="bi" width="16" height="16">
-                                    <use href="/image/search.svg" />
-                                </svg>
+            </div>
+            <div class="position-relative w-100  d-block d-md-none mt-2">
+
+                <form class="d-flex me-lg-3 col-lg-3 " role="search">
+                    <label class="form-control form-adorn d-flex align-items-center gap-2 rounded-pill">
+                        <div class="form-adorn-icon flex" aria-hidden="true">
+                            <svg class="bi" width="16" height="16">
+                                <use href="/image/search.svg" />
+                            </svg>
+                        </div>
+                        <input type="search" class="form-ghost py-1" placeholder=" Search...">
+                    </label>
+
+                </form>
+
+                <button type="submit"
+                    class="btn btn-warning rounded-pill position-absolute top-50 end-0 translate-middle-y me-1 py-0 px-3 fs-xs">
+                    search
+                </button>
+            </div>
+
+            <section class="mobilenavbar">
+                <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" data-bs-backdrop="static"
+                    style="width: 85%; background-color: rgb(243, 242, 238);">
+
+                    <div class="offcanvas-header">
+                        <button type="button" class="btn-close position-absolute bg-white p-2 rounded-circle bg-white "
+                            style="left: calc(100% + 15px); top: 15px;" data-bs-dismiss="offcanvas" aria-label="Close">
+                        </button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <div
+                            class=" col d-flex flex-column justify-content-start align-items-start py-3 order-1 order-lg-2 px-3 bg-white rounded-9 d-block d-md-none">
+                            <h2>Hey, Shoe lover !</h2>
+                            <p class="fs-sm">
+                                Login to manage your order, rewards, address and other details.
+                            </p>
+                            <button type="button"
+                                class="btn-solid theme-inverse btn-lg rounded-pill fs-sm px-4">Login/Singup</button>
+                        </div>
+
+                        <div class="d-block d-md-none bg-white m-1 mt-3 p-2 py-3 rounded-9 mb-5">
+                            <form class="d-flex me-lg-3 col-lg-3 " role="search">
+                                <label class="form-control form-adorn d-flex align-items-center gap-2 rounded-pill">
+                                    <div class="form-adorn-icon flex" aria-hidden="true">
+                                        <svg class="bi" width="16" height="16">
+                                            <use href="/image/search.svg" />
+                                        </svg>
+                                    </div>
+                                    <input type="search" class="form-ghost py-1" placeholder=" Search...">
+                                </label>
+
+                            </form>
+                            <img src="https://neemans.com/cdn/shop/files/EOSS_Hamburger.jpg?v=1798460160&width=600?width=800"
+                                class="img-fluid rounded-9   d-block d-md-none py-0 my-3" alt="...">
+
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <h6 class="mb-0 text-nowrap">Shop</h6>
+                                <div class="flex-grow-1 border-top"></div>
                             </div>
-                            <input type="search" class="form-ghost" placeholder=" Search...">
-                        </label>
+                            <div class="row  d-flex justify-content-center g-3 ">
+                                <div class="col-5 bg-muted-info rounded-9 ">
+                                    <p class="mt-2 m-0 ms-1">Men <i class="fa-solid fa-chevron-right ms-4"></i></p>
+                                    <img src="https://neemans.com/cdn/shop/files/Men_2a3fe05f-0002-4dc4-9370-c6859197c63a.png?v=1760278146&width=400"
+                                        class="img-fluid  px-0 my-3" alt="...">
+                                </div>
+                                <div class=" col-5 bg-subtle-danger rounded-9 ">
+                                    <p class="mt-2 m-0 ms-1">Women <i class="fa-solid fa-chevron-right ms-auto"></i></p>
+                                    <img src="https://neemans.com/cdn/shop/files/Women_77406ca9-a095-4381-87c8-740e15ae3432.png?v=1760278193&width=400"
+                                        class="img-fluid  d-block d-md-none px-0 my-3" alt="...">
+                                </div>
+                                <div class=" rounded-9 col-5 bg-subtle-success">
+                                    <p class="mt-2 m-0 ms-1">New <i class="fa-solid fa-chevron-right ms-4"></i></p>
+                                    <img src="https://neemans.com/cdn/shop/files/New_Launches_48dd9764-cde8-4a0e-8190-92a50950670d.png?v=1760261512&width=400"
+                                        class="img-fluid  d-block d-md-none px-0 my-3" alt="...">
+                                </div>
+                                <div class=" rounded-9  col-5 bg-muted-warning">
+                                    <p class="mt-2 m-0 ms-1">Store <i class="fa-solid fa-chevron-right ms-auto"></i></p>
+                                    <img src="https://neemans.com/cdn/shop/files/Offers.png?v=1760261500&width=400"
+                                        class="img-fluid  d-block d-md-none px-0 my-3" alt="...">
+                                </div>
+                                <div class=" rounded-9 col-5 bg-subtle-warning ">
+                                    <p class="mt-2 m-0 ms-1">Best<i class="fa-solid fa-chevron-right ms-4"></i></p>
+                                    <img src="https://neemans.com/cdn/shop/files/Best_Selling.png?v=1760300582&width=400"
+                                        class="img-fluid  d-block d-md-none px-0 my-3" alt="...">
+                                </div>
+                                <div class=" rounded-9  col-5 bg-subtle-warning">
+                                    <p class="mt-2 m-0 ms-1">Trending <i class="fa-solid fa-chevron-right ms-auto"></i>
+                                    </p>
+                                    <img src="https://neemans.com/cdn/shop/files/Trending.png?v=1760261504&width=400"
+                                        class="img-fluid  d-block d-md-none px-0  my-3" alt="...">
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center gap-3 mb-3 mt-3">
+                                <h6 class="mb-0 text-nowrap">Account</h6>
+                                <div class="flex-grow-1 border-top"></div>
+                            </div>
+                            <div class="row  d-flex justify-content-center g-2 ">
+                                <div
+                                    class=" rounded-9  col-5  border border-1 border-black d-flex justify-content-center justify-item-center align-items-center gap-1 py-2 ">
+                                    <span><i class="fa-regular fa-user"></i></span>
+                                    <p class="mb-0 fs-xs fw-bold">My Account </p>
 
-                    </form>
+                                </div>
+                                <div
+                                    class=" rounded-9  col-5 border border-1 border-black d-flex justify-content-center align-items-center gap-1 py-2">
+                                    <span><i class="fa-regular fa-user"></i></span>
+                                    <p class="mb-0 fs-xs fw-bold">My Orders </p>
+                                </div>
+                            </div>
 
-                    <ul class="navbar-nav">
+                            <button type="button"
+                                class="btn-solid theme-inverse btn-lg rounded-pill fs-sm px-4 mt-4 col-12">Login/Singup
+                            </button>
+                            <div
+                                class="mt-4 pt-3  border-top border-1 border-black d-flex justify-content-between px-1">
+                                <span><i class="fa-solid fa-location-dot"></i> Track order</span>
+                                <span><i class="fa-solid fa-chevron-right ms-4"></i></span>
+                            </div>
+                            <div
+                                class="mt-4 pt-3  border-top border-1 border-black d-flex justify-content-between px-1">
+                                <span><i class="fa-brands fa-apple"></i> Download App</span>
+                                <span><i class="fa-solid fa-chevron-right ms-4"></i></span>
+                            </div>
+                            <div
+                                class="mt-4 pt-3  border-top border-1 border-black d-flex justify-content-between px-1">
+                                <span><i class="fa-solid fa-store"></i> Nearby Store</span>
+                                <span><i class="fa-solid fa-chevron-right ms-4"></i></span>
+                            </div>
+                            <div
+                                class="mt-4 pt-3  border-top border-1 border-black d-flex justify-content-between px-1">
+                                <span> About</span>
+                                <span><i class="fa-solid fa-chevron-right ms-4"></i></span>
+                            </div>
+                            <div
+                                class="mt-4 py-3  border-top border-1 border-black d-flex justify-content-between px-1">
+                                <span>Help</span>
+                                <span><i class="fa-solid fa-chevron-right ms-4"></i></span>
+                            </div>
+                        </div>
 
-                        <a class="nav-link  d-flex flex-column align-items-center p-0 mx-2" href="#" role="button"
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+
+        <div class="offcanvas offcanvas-start  " data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
+            aria-labelledby="staticBackdropLabel" style="width: 85%; background-color: rgb(243, 242, 238);">
+            <div class="offcanvas-body  ">
+                <ul class="navbar-nav me-auto  mb-2 mb-lg-0 mx-5  ">
+                    <li class="nav-item dropdown px-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            New
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown px-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Men
+                        </a>
+                        <ul class="dropdown-menu ">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown px-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Women
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown px-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" style="color: rgba(198, 38, 38, 0.997);">
+                            Offers
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <form class="d-flex me-lg-3 col-lg-3 " role="search ">
+                    <label class="form-control form-adorn d-flex align-items-center gap-2 rounded-pill">
+                        <div class="form-adorn-icon flex" aria-hidden="true">
+                            <svg class="bi" width="16" height="16">
+                                <use href="/image/search.svg" />
+                            </svg>
+                        </div>
+                        <input type="search" class="form-ghost" placeholder=" Search...">
+                    </label>
+
+                </form>
+
+                <ul class="navbar-nav">
+
+                    <a class="nav-link  d-flex flex-column align-items-center p-0 mx-2" href="#" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fa-regular fa-user"></i>
+                        <span>Account</span>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#">Profile</a></li>
+                        <li><a class="dropdown-item" href="#">Orders</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#">Logout</a></li>
+                    </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link  d-flex flex-column align-items-center p-0 mx-3" href="#" role="button"
                             data-bs-toggle="dropdown" aria-expanded="false">
-                            <i class="fa-regular fa-user"></i>
-                            <span>Account</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span>CART</span>
                         </a>
                         <ul class="dropdown-menu dropdown-menu-end">
                             <li><a class="dropdown-item" href="#">Profile</a></li>
@@ -187,25 +358,10 @@
                             </li>
                             <li><a class="dropdown-item" href="#">Logout</a></li>
                         </ul>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link  d-flex flex-column align-items-center p-0 mx-3" href="#" role="button"
-                                data-bs-toggle="dropdown" aria-expanded="false">
-                                <i class="fa-solid fa-cart-shopping"></i>
-                                <span>CART</span>
-                            </a>
-                            <ul class="dropdown-menu dropdown-menu-end">
-                                <li><a class="dropdown-item" href="#">Profile</a></li>
-                                <li><a class="dropdown-item" href="#">Orders</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Logout</a></li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
+                    </li>
+                </ul>
             </div>
+        </div>
         </div>
     </nav>
 
@@ -272,15 +428,16 @@
 
     <section class="Circlelist my-4">
 
-        <div class="d-flex flex-nowrap overflow-x-auto overflow-y-hidden gap-3 py- px-5 category-scroll">
+        <div
+            class="d-flex flex-nowrap overflow-x-auto overflow-y-hidden gap-1 py- px-5 category-scroll justify-content-center ms-3">
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
                 <div class="position-relative d-inline-block">
-                    <div
-                        class="category-circle  rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                        <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
-                            alt="New Launches" class="img-fluid category-circle rounded-circle border">
+                    <div class="category-circle  rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                        style="width: 72px; height: 72px;">
+                        <img src="https://neemans.com/cdn/shop/files/New_Launches_2.png?v=1791810279&width=220"
+                            alt="New Launches" class="img-fluid category-circle rounded-circle border w-100 h-60">
                     </div>
 
                 </div>
@@ -290,9 +447,9 @@
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
                 <div class="position-relative d-inline-block">
-                    <div
-                        class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                        <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                    <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                        style="width: 72px; height: 72px;">
+                        <img src="https://neemans.com/cdn/shop/files/Begin_Walk_1.png?v=1791810280&width=220"
                             alt="Begin Walk" class="img-fluid category-circle rounded-circle border">
                     </div>
 
@@ -302,8 +459,8 @@
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                    style="width: 72px; height: 72px;">
                     <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
                         alt="Sneakers" class="img-fluid category-circle rounded-circle border">
                 </div>
@@ -312,9 +469,9 @@
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/Slip_Ons_eb437fd3-1d4b-4f6f-b839-95f495beebbc.png?v=1791809366&width=220"
                         alt="Slip Ons" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Slip Ons</p>
@@ -322,9 +479,9 @@
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/Oxfords_cde62a6e-e81b-4cc8-bb74-e56db31e275e.png?v=1791809366&width=220"
                         alt="Sneakers" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Sneakers</p>
@@ -332,9 +489,9 @@
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/Loafers_1592270b-9152-4d62-b73a-df6dee8bff05.png?v=1791809549&width=220"
                         alt="Slip Ons" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Slip Ons</p>
@@ -342,9 +499,9 @@
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/Loafers_1592270b-9152-4d62-b73a-df6dee8bff05.png?v=1791809549&width=220"
                         alt="Sneakers" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Sneakers</p>
@@ -352,18 +509,18 @@
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1 "
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/Flip_Flops_bd6ff0c5-8427-4aca-a167-2b13ec298160.png?v=1791809366&width=220"
                         alt="Slip Ons" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Slip Ons</p>
             </a>
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/Slides_762ddc69-46d9-475b-aa7b-cd98557577df.png?v=1791809563&width=220"
                         alt="Sneakers" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Sneakers</p>
@@ -371,18 +528,18 @@
 
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto p-1"
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/Sandals_8f4887bf-57a9-4fa6-b120-2d76327738f1.png?v=1791809366&width=220"
                         alt="Slip Ons" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Slip Ons</p>
             </a>
 
             <a href="#" class="text-decoration-none text-dark text-center category-item">
-                <div
-                    class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1">
-                    <img src="https://neemans.com/cdn/shop/files/Sneakers_3c791a21-456c-4e22-a1f1-684c0ea9526c.png?v=1791809366&width=220"
+                <div class="category-circle rounded-circle border d-flex align-items-center justify-content-center mx-auto  p-1"
+                    style="width: 72px; height: 72px;">
+                    <img src="https://neemans.com/cdn/shop/files/image_69863_1_1.png?v=1790254915&width=220"
                         alt="Slip Ons" class="img-fluid category-circle rounded-circle border">
                 </div>
                 <p class="mt-2 mb-0 small fw-medium">Slip Ons</p>
@@ -449,8 +606,24 @@
 
         <div>
             <div class="place-items-center text-center pt-5 pb-5 bg-body-tertiary px-3">
-                <div class=" bg-muted-success p-3 px-4 rounded-pill">
-                    <i class="fa-solid fa-leaf"></i>
+                <div class="border border-1 border-black p-3 px-4 rounded-pill " style="color: green;">
+                    <svg aria-hidden="true" focusable="false" fill="none" width="32" class="nms-icon nms-icon--plant "
+                        viewBox="0 0 25 24" role="img" aria-label="Plant">
+                        <path
+                            d="M13.4879 13.2622C10.4954 8.27378 14.4854 3.28628 22.9651 3.78503C23.4686 12.2647 18.4764 16.2547 13.4879 13.2622Z"
+                            stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                        </path>
+                        <path
+                            d="M8.79387 14.2942C10.9314 10.7317 8.08137 7.16923 2.02418 7.52455C1.66793 13.5817 5.23136 16.4317 8.79387 14.2942Z"
+                            stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                        </path>
+                        <path d="M5.75 11.2502L11.75 17.2502" stroke="currentColor" stroke-width="1.25"
+                            stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path
+                            d="M19.25 7.50024L13.5078 13.2424C12.9505 13.7996 12.5084 14.4611 12.2068 15.1891C11.9052 15.9172 11.75 16.6975 11.75 17.4856V20.2502"
+                            stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                        </path>
+                    </svg>
                 </div>
                 <h2 class="p-3" style="color: green;">Good for You & Better for the Planet </h2>
                 <p class="text-center">
@@ -842,7 +1015,7 @@
 
                                 <div id="productCard1" class="carousel slide">
 
-                                  
+
                                     <div class="carousel-inner bg-light">
                                         <div class="carousel-item active">
                                             <div class="ratio ratio-1x1">
@@ -872,7 +1045,7 @@
 
                                     <div class="card-body d-flex flex-column">
 
-                                      
+
                                         <div
                                             class="carousel-indicators position-static justify-content-start m-0 mb-3 gap-2">
                                             <button type="button" data-bs-target="#productCard1" data-bs-slide-to="0"
@@ -901,7 +1074,7 @@
                                             </button>
                                         </div>
 
-                                       
+
                                         <h6 class="card-title fw-semibold mb-1">Crossover Brogues : Tan</h6>
                                         <div class="small text-warning mb-1">
                                             ★★★★★ <span class="text-dark fw-semibold">4.8</span> <span
@@ -913,7 +1086,7 @@
                                             <span class="text-success small fw-semibold ms-1">50% Off</span>
                                         </p>
 
-                                       
+
                                         <button type="button" class="btn btn-dark w-100 rounded-pill py-2 mt-auto">
                                             <i class="fa-solid fa-cart-shopping me-2"></i> Add to Cart
                                         </button>
@@ -935,7 +1108,7 @@
 
                                 <div id="productCard2" class="carousel slide">
 
-                                  
+
                                     <div class="carousel-inner bg-light">
                                         <div class="carousel-item active">
                                             <div class="ratio ratio-1x1">
@@ -1119,7 +1292,7 @@
     </section>
 
     <section class="imagesection py-lg-5 px-lg-5">
-         <img src="https://neemans.com/cdn/shop/files/Clearance_-_WEB_BANNER_1.jpg?v=1797407248&width=2400"
+        <img src="https://neemans.com/cdn/shop/files/Clearance_-_WEB_BANNER_1.jpg?v=1797407248&width=2400"
             class="img-fluid rounded-6 d-none d-md-block " alt="...">
         <img src="https://neemans.com/cdn/shop/files/Clearance_-_MOB_BANNER_1.jpg?v=1797407253&width=1000"
             class="img-fluid   d-block d-md-none py-0" alt="...">
@@ -1161,12 +1334,12 @@
             <div class="carousel-inner rounded-5">
                 <div class="carousel-item active">
 
-                    
-                   <div
+
+                    <div
                         class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3 d-flex flex-nowrap justify-content-center overflow-x-auto w-100 no-scrollbar">
 
 
-                       
+
                         <div class="col">
                             <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
 
@@ -1938,7 +2111,7 @@
                             </div>
 
 
-                            <!-- SHOP BY USE -->
+
                             <div class="col-12 col-lg-4 mb-4">
 
                                 <div class="d-flex align-items-center gap-3 mb-3">
@@ -1947,7 +2120,7 @@
                                 </div>
 
                                 <div class="row fs-sm">
-                                    <div class="col-3 text-start">
+                                    <div class="col-5 text-start">
                                         <ul class="list-unstyled">
                                             <li class="mb-3"><a class="text-dark text-decoration-none"
                                                     href="">Casual</a>
@@ -1968,7 +2141,7 @@
                                         </ul>
                                     </div>
 
-                                    <div class="col-4 ms-5 text-start">
+                                    <div class="col-4 ms-3 text-start">
                                         <ul class="list-unstyled">
                                             <li class="mb-3"><a class="text-dark text-decoration-none"
                                                     href="">Formal</a>
@@ -2028,44 +2201,46 @@
                         <div class="row py-4">
 
 
-                            <div class="col-12 col-lg-4 mb-4 ">
+                            <div class="col-12 col-lg-6 mb-4 ">
 
                                 <div class="d-flex align-items-center gap-3 mb-3">
-                                    <h6 class="mb-0 text-nowrap">Shop By Category</h6>
+                                    <h6 class="mb-0 text-nowrap">Offers & Rewards</h6>
                                     <div class="flex-grow-1 border-top"></div>
                                 </div>
 
                                 <div class="row fs-sm">
-                                    <div class="col-3 text-start">
+                                    <div class="col-6 text-start">
                                         <ul class="list-unstyled">
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Sneakers</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Discover
+                                                    Comfort Club</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Loafers</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Neeman's
+                                                    App Benefits</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Flats</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Gift
+                                                    Card</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Slides</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Student
+                                                    Discount</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Clogs</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Limited
+                                                    Stock</a>
                                             </li>
                                         </ul>
                                     </div>
 
-                                    <div class="col-4 ms-5  text-start">
+                                    <div class="col-4 ms-3  text-start">
                                         <ul class="list-unstyled">
-                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Slip
-                                                    Ons</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Contact
+                                                    Us
+                                                </a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Oxfords</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Track
+                                                    Order</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Flip
-                                                    Flops</a></li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Sandals</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Exchange
+                                                </a></li>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">FAQ</a>
                                             </li>
                                         </ul>
                                     </div>
@@ -2074,52 +2249,53 @@
                             </div>
 
 
-                            <!-- SHOP BY USE -->
-                            <div class="col-12 col-lg-4 mb-4">
+
+                            <div class="col-12 col-lg-5 mb-4">
 
                                 <div class="d-flex align-items-center gap-3 mb-3">
-                                    <h6 class="mb-0 text-nowrap">Shop By Use</h6>
+                                    <h6 class="mb-0 text-nowrap">About Us</h6>
                                     <div class="flex-grow-1 border-top"></div>
                                 </div>
 
                                 <div class="row fs-sm">
-                                    <div class="col-3 text-start">
+                                    <div class="col-5 text-start">
                                         <ul class="list-unstyled">
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Casual</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Brand
+                                                    Impact</a>
+                                            </li>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Near By
+                                                    Store</a>
+                                            </li>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Store
+                                                    Reviews</a>
+                                            </li>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Blogs</a>
                                             </li>
                                             <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Sports</a>
-                                            </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Signature</a>
-                                            </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Retro</a>
-                                            </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Extra-Soft</a></li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Outdoor</a>
-                                            </li>
+                                                    href="">Careers</a></li>
+
                                         </ul>
                                     </div>
 
-                                    <div class="col-4 ms-5 text-start">
+
+                                    <div class="col-5 ms-3 text-start">
                                         <ul class="list-unstyled">
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Formal</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Exchange
+                                                    Policy</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Walking</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Privacy
+                                                    Policy</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Chunky</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Cookie
+                                                    Policy</a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Daily
-                                                    Use</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Terms And
+                                                    Conditions
+                                                </a>
                                             </li>
-                                            <li class="mb-3"><a class="text-dark text-decoration-none"
-                                                    href="">Trendy</a>
+                                            <li class="mb-3"><a class="text-dark text-decoration-none" href="">Comfort
+                                                    Club Terms
+                                                </a>
                                             </li>
                                         </ul>
                                     </div>
@@ -2131,7 +2307,7 @@
                     </div>
 
 
-                    <div class="col-12 col-lg-4 order-1 order-lg-2 m-auto">
+                    <div class="col-12 col-lg-4 order-2 order-lg-2 m-auto">
 
                         <div class="row g-2 w-100 m-0">
 

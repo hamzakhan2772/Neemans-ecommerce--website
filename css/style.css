@@ -58,6 +58,15 @@ img {
 }
 
 
+.offcanvas {
+    scrollbar-width: none;
+}
+
+.offcanvas::-webkit-scrollbar {
+    display: none;
+}
+
+
 
 
 
